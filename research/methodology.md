@@ -89,7 +89,7 @@ Do not describe this ratio as a tax-free raise or a guaranteed percentage increa
 - Eurostat annual net earnings, dataset **earn_nt_net**: https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table
 - Eurostat annual net earnings for a full-time single worker without children at average wage, dataset **earn_nt_netft** (use as a cross-check only after verifying its unit; published comparisons may be in purchasing power standards rather than nominal EUR): https://ec.europa.eu/eurostat/databrowser/product/view/EARN_NT_NETFT
 - Eurostat HICP current datasets and classification notes (ECOICOP version 2): https://ec.europa.eu/eurostat/web/hicp/information-data
-- Eurostat HICP current monthly indices under ECOICOP version 2: https://ec.europa.eu/eurostat/databrowser/
+- Eurostat HICP current monthly indices under ECOICOP version 2, dataset **prc_hicp_minr**: https://ec.europa.eu/eurostat/databrowser/product/view/prc_hicp_minr
 - Eurostat HICP metadata: https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm
 - European Central Bank reference exchange rates: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
 
