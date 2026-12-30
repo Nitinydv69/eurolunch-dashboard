@@ -137,3 +137,23 @@ A further web research pass added 14 retailer price leads (G011–G024) to `rese
 No grocery basket total is calculated. Even where unit prices allow a provisional ingredient allocation, the complete recipe cannot be costed consistently until local store selection, chickpea drained weight, produce mass and lemon yield are confirmed. The new leads do not increase the count of accepted grocery observations or verified retailers in the source register.
 
 Next: validate a specific store/postcode per capital, capture the complete ingredient basket at that store, then obtain the Eurostat wage extract with explicit dimensions. Do not rank cities until these checks pass.
+
+
+## 11. Wage benchmark cross-check — 2025
+
+A provisional secondary transcription has been added at `data/raw/net_earnings_secondary_crosscheck.csv` for the six pilot countries. It reports annual nominal-euro net earnings for a single person without children at 100% of average earnings:
+
+| Country | 2025 annual net earnings |
+|---|---:|
+| France | €32,346 |
+| Germany | €36,535 |
+| Italy | €27,788 |
+| Spain | €27,041 |
+| Netherlands | €40,793 |
+| Poland | €19,086 |
+
+The figures are reported by Civitascope as derived from Eurostat's `earn_nt_net` dataset. Eurostat confirms that this dataset covers 2000–2025 and reports annual net earnings in euro, national currency and PPS. However, the six values above are **not yet a direct Eurostat API extract**. They are stored separately as a secondary cross-check and must not be silently promoted into the official raw extract. The official raw file `data/raw/eurostat_net_earnings.csv` remains header-only pending direct extraction and flag/dimension verification.
+
+Sources: [Eurostat dataset](https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table?lang=en) and [Civitascope's 2025 table and country values](https://civitascope.eu/en/net-annual-earnings-of-an-average-single-worker-in-the-eu-2025).
+
+**Important interpretation:** these are national illustrative net-earnings benchmarks, not city-specific salaries or the income of a typical individual in the capital. They can provide context only after the restaurant and home-lunch measures are validated. Do not use the PPS version in nominal-euro calculations.
