@@ -7,7 +7,7 @@
 ## Work packages
 
 ### WP1 — Lock definitions
-- Freeze the standard lunch definition and the single-serving home-lunch recipe before collection.
+- Freeze the standard lunch definition and the single-serving home-lunch recipe before collection. The pilot uses [standard_lunch_recipe.md](standard_lunch_recipe.md), recipe ID EUROLUNCH-R01 v1.0: 75 g dry rice, 100 g cooked/drained chickpeas, 150 g mixed vegetables, 10 ml olive oil, 10 ml lemon juice, and a consistent pantry allowance.
 - Define exclusions: delivery, discounts, alcohol, tips, premium restaurants, and bundled offers that cannot be separated.
 - Create a versioned data dictionary and observation schema.
 
@@ -20,7 +20,7 @@
 - Summarise with median, IQR, sample count, minimum, and maximum.
 
 ### WP3 — Home meal ingredient prices
-- Finalise one repeatable one-person lunch recipe with fixed ingredient quantities.
+- Use the fixed one-person recipe in [standard_lunch_recipe.md](standard_lunch_recipe.md). Record the same ingredient quantities and product forms in each capital; document any substitution.
 - Select at least 2 mainstream supermarket retailers per capital where online prices are publicly accessible.
 - Capture product/package price and package size; calculate recipe cost from unit prices.
 - Prefer standard, non-promotional prices. Record promotions separately.
