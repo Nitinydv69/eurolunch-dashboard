@@ -47,7 +47,7 @@ Eurostat describes net earnings as pay after income tax and employee social-secu
 
 ### 3.4 Inflation and time alignment
 
-Use the current Eurostat HICP indices under the ECOICOP version 2 classification (folder prc_hicp_ecoicop2), selecting the food and non-alcoholic beverages aggregate and the closest available restaurants-related aggregate. The older prc_hicp_midx series is archived and should not be used for new updates. With the 2026 release, Eurostat re-referenced HICP indices to 2025=100 and adopted ECOICOP version 2.
+Use the current Eurostat monthly HICP dataset **prc_hicp_minr** in the ECOICOP version 2 folder (prc_hicp_ecoicop2), selecting the food and non-alcoholic beverages aggregate and the closest available restaurants-related aggregate. The older ECOICOP version 1 monthly series, including prc_hicp_midx, is archived and should not be used for new updates. With the 2026 release, Eurostat re-referenced HICP indices to 2025=100 and adopted ECOICOP version 2.
 
 Use HICP only as an inflation/context series. It is not a direct city-level price quote and must not be used to manufacture a capital-city meal price. Store the reference month, classification version, and index base. Prefer the latest common month available for all EU-27 countries.
 
@@ -87,7 +87,7 @@ Do not describe this ratio as a tax-free raise or a guaranteed percentage increa
 ## 6. Primary sources
 
 - Eurostat annual net earnings, dataset **earn_nt_net**: https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table
-- Eurostat annual net earnings for a full-time single worker without children at average wage, dataset **earn_nt_netft**: https://ec.europa.eu/eurostat/databrowser/product/view/EARN_NT_NETFT
+- Eurostat annual net earnings for a full-time single worker without children at average wage, dataset **earn_nt_netft** (use as a cross-check only after verifying its unit; published comparisons may be in purchasing power standards rather than nominal EUR): https://ec.europa.eu/eurostat/databrowser/product/view/EARN_NT_NETFT
 - Eurostat HICP current datasets and classification notes (ECOICOP version 2): https://ec.europa.eu/eurostat/web/hicp/information-data
 - Eurostat HICP current monthly indices under ECOICOP version 2: https://ec.europa.eu/eurostat/databrowser/
 - Eurostat HICP metadata: https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm
