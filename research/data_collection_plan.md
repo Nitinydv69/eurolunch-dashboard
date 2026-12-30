@@ -29,11 +29,11 @@
 ### WP4 — National wage context
 - Download Eurostat dataset earn_nt_net.
 - Select annual net earnings, single person without children at 100% of average earnings, euro currency, latest common complete year for EU-27.
-- Preserve Eurostat flags and metadata. Cross-check a sample against OECD Taxing Wages where the country is covered.
+- Preserve Eurostat flags and metadata. Cross-check a sample against OECD Taxing Wages where the country is covered. Treat earn_nt_netft cautiously: verify its unit, since published comparisons may use purchasing power standards rather than nominal EUR.
 - Label this as a national modelled wage benchmark, not a capital-city salary.
 
 ### WP5 — Inflation and FX
-- Download monthly HICP for food and non-alcoholic beverages and restaurants-related consumption categories for all EU-27 countries.
+- Download current monthly HICP dataset prc_hicp_minr in the ECOICOP version 2 folder for food and non-alcoholic beverages and the closest restaurants-related consumption category for all EU-27 countries. The older ECOICOP version 1 series is archived.
 - Use it to contextualise price changes and identify the common latest month, not to infer absolute city prices.
 - Convert local-currency prices to EUR using ECB reference rates aligned to the collection date; retain local-currency values and FX metadata.
 
