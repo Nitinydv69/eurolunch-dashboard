@@ -27,9 +27,8 @@
 - If a retailer blocks public access or does not show a local price, record unavailable and select another documented retailer rather than scraping around access controls.
 
 ### WP4 — National wage context
-- Download Eurostat dataset earn_nt_net.
-- Select annual net earnings, single person without children at 100% of average earnings, euro currency, latest common complete year for EU-27.
-- Preserve Eurostat flags and metadata. Cross-check a sample against OECD Taxing Wages where the country is covered. Treat earn_nt_netft cautiously: verify its unit, since published comparisons may use purchasing power standards rather than nominal EUR.
+- Download Eurostat dataset earn_nt_net. Its current published data coverage is 2000–2025 (last update 10 November 2026). The default table view may select a different earnings case and PPS, so explicitly set currency = EUR, earnings structure = net earnings, earnings case = single person without children at 100% of average earnings, and annual frequency. Confirm the latest common year and EU-27 coverage from the downloaded extract; do not assume the default view is the desired profile.
+- Preserve Eurostat flags and metadata. Cross-check a sample against OECD Taxing Wages where the country is covered. Dataset earn_nt_netft is a useful full-time single-worker cross-check, but Eurostat's published comparison is in purchasing power standards (PPS), so do not treat it as nominal EUR. Treat earn_nt_netft cautiously: verify its unit, since published comparisons may use purchasing power standards rather than nominal EUR.
 - Label this as a national modelled wage benchmark, not a capital-city salary.
 
 ### WP5 — Inflation and FX
