@@ -39,7 +39,7 @@ The meal should be nutritionally ordinary and practical, not described as nutrit
 
 ### 3.3 Salary context
 
-Use Eurostat annual net earnings dataset **earn_nt_net**, selecting the case for a single person without children earning 100% of average earnings, net earnings, currency = euro, annual frequency, and the latest complete year available for all EU-27 countries.
+Use Eurostat annual net earnings dataset **earn_nt_net**, selecting the case for a single person without children earning 100% of average earnings, net earnings, currency = euro, annual frequency, and the latest complete common year available for all EU-27 countries. At the protocol date, the dataset covers 2000–2025 and was updated on 10 November 2026; verify the selected dimension values and country coverage at extraction time.
 
 This is a national modelled wage benchmark, not a city salary survey and not an estimate of every worker's take-home pay. Preserve the reference year and Eurostat flags. If any country-year is missing, report it as missing rather than substituting a different household type without disclosure.
 
@@ -47,11 +47,9 @@ Eurostat describes net earnings as pay after income tax and employee social-secu
 
 ### 3.4 Inflation and time alignment
 
-Use Eurostat monthly HICP for:
-- Food and non-alcoholic beverages (COICOP/ECOICOP food aggregate), and
-- Restaurants and accommodation services (or the closest available restaurant-specific aggregate).
+Use the current Eurostat HICP indices under the ECOICOP version 2 classification (folder prc_hicp_ecoicop2), selecting the food and non-alcoholic beverages aggregate and the closest available restaurants-related aggregate. The older prc_hicp_midx series is archived and should not be used for new updates. With the 2026 release, Eurostat re-referenced HICP indices to 2025=100 and adopted ECOICOP version 2.
 
-Use HICP only as an inflation/context series. It is not a direct city-level price quote and must not be used to manufacture a capital-city meal price. Store the reference month and index base. Prefer the latest common month available for all EU-27 countries.
+Use HICP only as an inflation/context series. It is not a direct city-level price quote and must not be used to manufacture a capital-city meal price. Store the reference month, classification version, and index base. Prefer the latest common month available for all EU-27 countries.
 
 ### 3.5 Currency conversion
 
@@ -90,7 +88,8 @@ Do not describe this ratio as a tax-free raise or a guaranteed percentage increa
 
 - Eurostat annual net earnings, dataset **earn_nt_net**: https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table
 - Eurostat annual net earnings for a full-time single worker without children at average wage, dataset **earn_nt_netft**: https://ec.europa.eu/eurostat/databrowser/product/view/EARN_NT_NETFT
-- Eurostat monthly HICP dataset, current replacement series **prc_hicp_minr**: https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table
+- Eurostat HICP current datasets and classification notes (ECOICOP version 2): https://ec.europa.eu/eurostat/web/hicp/information-data
+- Eurostat HICP current monthly indices under ECOICOP version 2: https://ec.europa.eu/eurostat/databrowser/
 - Eurostat HICP metadata: https://ec.europa.eu/eurostat/cache/metadata/en/prc_hicp_esms.htm
 - European Central Bank reference exchange rates: https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
 
