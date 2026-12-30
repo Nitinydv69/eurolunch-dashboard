@@ -98,3 +98,15 @@ Do not copy the default 50%-of-average earnings view or a PPS series. Preserve E
 ## 8. Go/no-go decision
 
 **No-go for savings calculations or city rankings at this stage.** We have 15 official menu leads, but all six cities are below the minimum five observations and the meal formats are not yet harmonised. Grocery and wage inputs are not yet collected. Continue collection and validation before calculating savings.
+
+## 9. Retailer price leads (not accepted as city observations)
+
+A separate lead file now records ten online product-price references in Italy, France, Poland and the Netherlands: `research/retailer_price_leads.csv`. These are leads for local verification, not eligible grocery observations. Some listings are out of stock, some depend on the selected store or delivery postcode, and some products do not match the recipe form (for example, dry chickpeas versus cooked/drained chickpeas). The lead file records these limitations explicitly. No recipe cost has been calculated from these leads.
+
+Examples:
+- Conad online lists 1 kg rice at €2.49, but the product page showed unavailable/out of stock at capture time.
+- Carrefour lists a 530 g net-drained chickpea can at €1.19, while warning that price depends on the selected store or delivery mode.
+- Auchan Poland lists rice, carrots, tomatoes and courgettes, but the delivery/store postcode has not been validated for Warsaw.
+- Albert Heijn's online recipe/product listing shows rice and olive oil prices, but a specific Amsterdam store and current stock have not been confirmed.
+
+These leads must be replaced or confirmed against the selected local retailer store before they enter `data/raw/grocery_observations.csv`. See the direct URLs and notes in the lead file.
