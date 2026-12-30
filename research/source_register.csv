@@ -8,21 +8,21 @@ CZ,Czechia,Prague,CZK,5,0,,2,0,Eurostat earn_nt_net,,planned,
 DK,Denmark,Copenhagen,DKK,5,0,,2,0,Eurostat earn_nt_net,,planned,
 EE,Estonia,Tallinn,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 FI,Finland,Helsinki,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
-FR,France,Paris,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
-DE,Germany,Berlin,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
+"FR","France","Paris","EUR","5","3","https://www.biondi-restaurant.fr/menu/;https://labaraque.com/dejeuner/;https://chezpaul.com/en/offer-a-good-restaurant/","2","0","Eurostat earn_nt_net","","pilot-partial",Restaurant menus collected; meal formats differ and inclusion review pending. Grocery and wage extraction not yet complete.
+"DE","Germany","Berlin","EUR","5","3","https://bellucci.de/en/lunch/;https://laesperanza.de/en/lunch-menu/;https://luardi.de/en","2","0","Eurostat earn_nt_net","","pilot-partial",Restaurant menus collected; meal formats differ and inclusion review pending. Grocery and wage extraction not yet complete.
 GR,Greece,Athens,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 HU,Hungary,Budapest,HUF,5,0,,2,0,Eurostat earn_nt_net,,planned,
 IE,Ireland,Dublin,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
-IT,Italy,Rome,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
+"IT","Italy","Rome","EUR","5","2","https://www.latavernetta48.com/menu-pranzo;https://www.zumarestaurant.com/it/rome/whats-on/weekday-lunch-at-zuma","2","0","Eurostat earn_nt_net","","pilot-partial",Restaurant menus collected; meal formats differ and inclusion review pending. Grocery and wage extraction not yet complete.
 LV,Latvia,Riga,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 LT,Lithuania,Vilnius,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 LU,Luxembourg,Luxembourg City,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 MT,Malta,Valletta,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
-NL,Netherlands,Amsterdam,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
-PL,Poland,Warsaw,PLN,5,0,,2,0,Eurostat earn_nt_net,,planned,
+"NL","Netherlands","Amsterdam","EUR","5","2","https://restauranthendrik.nl/en/amsterdam/menu/lunch/;https://ilprimoristorante.nl/lunch-amsterdam/","2","0","Eurostat earn_nt_net","","pilot-partial",Restaurant menus collected; meal formats differ and inclusion review pending. Grocery and wage extraction not yet complete.
+"PL","Poland","Warsaw","PLN","5","3","https://drevnykocur.pl/warszawaform/en/lunch/;https://wi-taj.pl/en/lunch/;https://the-exchange.pl/lunch-menu/","2","0","Eurostat earn_nt_net","","pilot-partial",Restaurant menus collected; meal formats differ and inclusion review pending. Grocery and wage extraction not yet complete.
 PT,Portugal,Lisbon,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 RO,Romania,Bucharest,RON,5,0,,2,0,Eurostat earn_nt_net,,planned,
 SK,Slovakia,Bratislava,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 SI,Slovenia,Ljubljana,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
-ES,Spain,Madrid,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
+"ES","Spain","Madrid","EUR","5","2","https://olimpiayteresa.com/menu-diario/;https://www.restaurantesmadridmadriz.es/menu-del-dia/","2","0","Eurostat earn_nt_net","","pilot-partial",Restaurant menus collected; meal formats differ and inclusion review pending. Grocery and wage extraction not yet complete.
 SE,Sweden,Stockholm,SEK,5,0,,2,0,Eurostat earn_nt_net,,planned,
