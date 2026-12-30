@@ -110,3 +110,30 @@ Examples:
 - Albert Heijn's online recipe/product listing shows rice and olive oil prices, but a specific Amsterdam store and current stock have not been confirmed.
 
 These leads must be replaced or confirmed against the selected local retailer store before they enter `data/raw/grocery_observations.csv`. See the direct URLs and notes in the lead file.
+
+
+## 10. Grocery price discovery pass — 2026-12-30
+
+A further web research pass added 14 retailer price leads (G011–G024) to `research/retailer_price_leads.csv`. These remain **leads, not accepted city observations**.
+
+| Capital | New leads | What was found | Main limitation |
+|---|---:|---|---|
+| Paris | 4 | Carrefour rice, drained chickpeas, courgette and tomatoes | Carrefour price depends on selected store / delivery mode; no Paris store was selected |
+| Rome | 2 | Conad rice and chickpeas | Both pages explicitly showed out of stock; delivery store not verified |
+| Berlin | 1 | REWE long-grain rice via Wolt | One product only; third-party marketplace listing, Pankow branch |
+| Madrid | 0 | No suitable official product-price page validated in this pass | No basket prices added |
+| Amsterdam | 7 | AH rice, chickpeas, tomatoes, courgette, carrots, olive oil and lemon | Store selection not confirmed; chickpea drained weight, courgette mass and lemon juice yield unresolved |
+| Warsaw | 0 | Existing Auchan leads retained | Existing store evidence points to Marki, outside Warsaw city; not accepted as a Warsaw-city price |
+
+### Useful captured price points (not city estimates)
+
+- Paris Carrefour: long-grain rice 1 kg €1.75; chickpeas 530 g net drained €1.19; courgette €2.69/kg; tomatoes €4.68/kg. Carrefour explicitly says product prices depend on the selected store or collection/delivery method. Sources: [rice category](https://www.carrefour.fr/r/epicerie-salee/pates-riz-feculents), [chickpeas product](https://www.carrefour.fr/p/pois-chiches-carrefour-classic-3560070329410), [fruit and vegetable category](https://www.carrefour.fr/r/fruits-et-legumes?page=1).
+- Rome Conad: rice 1 kg €2.29 and chickpeas 400 g €1.79, but both product pages showed out-of-stock status. They are recorded as leads only and excluded from costing. Sources: [rice](https://spesaonline.conad.it/p/conad-roma-1-kg--203736), [chickpeas](https://spesaonline.conad.it/p/conad-ceci-400-g--401871).
+- Berlin REWE via Wolt: Oryza long-grain rice 1 kg €3.59 at the Pankow delivery branch. This is a third-party marketplace price, not a full REWE basket. Source: [REWE Pankow rice listing](https://wolt.com/de/deu/berlin/venue/rewe-sofort-lieferung-pankow/items/reis-45).
+- Amsterdam AH: white rice 1 kg €1.99; chickpeas 400 g €0.89; tomatoes 500 g €1.99; courgette €0.85 each; snack carrots 150 g €0.99; olive oil 1 L €7.99; lemon €0.75 each. Store selection is not confirmed, and some package/edible-yield details are unresolved. Sources: [rice](https://www.ah.nl/producten/product/wi421641/witte-rijst), [chickpeas](https://www.ah.nl/producten/product/wi167873/kikkererwten), [tomatoes](https://www.ah.nl/producten/product/wi4088/tomaten), [courgette](https://www.ah.nl/producten/product/wi4164/ah-courgette), [vegetable category](https://www.ah.nl/producten/6401/groente-aardappelen), [AH recipe/product listing](https://www.ah.nl/allerhande/recepten/peulvruchten).
+
+### Decision
+
+No grocery basket total is calculated. Even where unit prices allow a provisional ingredient allocation, the complete recipe cannot be costed consistently until local store selection, chickpea drained weight, produce mass and lemon yield are confirmed. The new leads do not increase the count of accepted grocery observations or verified retailers in the source register.
+
+Next: validate a specific store/postcode per capital, capture the complete ingredient basket at that store, then obtain the Eurostat wage extract with explicit dimensions. Do not rank cities until these checks pass.
