@@ -1,7 +1,7 @@
 country_code,country,capital,local_currency,restaurant_target_n,restaurant_n_collected,restaurant_source_urls,grocery_retailers_target,grocery_sources_collected,wage_dataset,wage_reference_year,status,notes
 AT,Austria,Vienna,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 BE,Belgium,Brussels,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
-BG,Bulgaria,Sofia,BGN,5,0,,2,0,Eurostat earn_nt_net,,planned,
+BG,Bulgaria,Sofia,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 HR,Croatia,Zagreb,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 CY,Cyprus,Nicosia,EUR,5,0,,2,0,Eurostat earn_nt_net,,planned,
 CZ,Czechia,Prague,CZK,5,0,,2,0,Eurostat earn_nt_net,,planned,
